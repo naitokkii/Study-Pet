@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Study Pet</title>
+<meta name="claude:search" content="A cozy pixel-art virtual pet game. Adopt and name a fox and a crow, then run focus timers, track tasks and study history, pet them and change the weather.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eaddf4;--card:#fff7fb;--ink:#3d2b52;--pop:#ffc2d1;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#211933;--card:#31264a;--ink:#f7edff;--pop:#85476d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#211933;--card:#31264a;--ink:#f7edff;--pop:#85476d}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px 'Pixelify Sans',monospace}
+main{max-width:800px;margin:auto;padding:12px;display:grid;gap:10px}h1{margin:0}
+#game canvas{display:block;width:100%!important;height:auto!important;image-rendering:pixelated;border:4px solid var(--ink);border-radius:8px;box-sizing:border-box}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:8px;padding:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button,input{font:inherit;color:var(--ink);border:3px solid var(--ink);border-radius:6px;padding:8px 12px;background:var(--card);max-width:100%;box-sizing:border-box}
+button{background:var(--pop);cursor:pointer}label{display:grid;gap:4px;margin:8px 0}
+select{font:inherit;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:6px;padding:8px;max-width:100%}.card .row{margin-top:8px;align-items:center}.time{font-size:56px;text-align:center}button[aria-pressed=true]{outline:3px solid #e8437a}progress{width:100%;accent-color:#9b7fd1}.task{display:flex;gap:8px;align-items:center;margin:0}
+.need{display:grid;grid-template-columns:52px 1fr 80px;gap:8px;align-items:center}
+.grow{flex:1}button:disabled{opacity:.5;cursor:default}#game.edit canvas{touch-action:none!important}
+.page{display:grid;gap:10px}.page[hidden]{display:none}audio,input[type=range]{width:100%}
+.grid{display:grid;gap:4px;margin:8px 0}.cell{height:44px;padding:0;touch-action:manipulation}.cell.zone{outline:2px dashed var(--ink);outline-offset:-4px}
+</style></head><body><div id="root"></div><script>/*JS*/</script></body></html>
